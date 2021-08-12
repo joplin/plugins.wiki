@@ -1,12 +1,13 @@
 # Plugin Repository Status
 
-Last run: 2021-08-12 20:02:24 +0000
+Last run: 2021-08-12 20:32:26 +0000
 
-Plugins updated/added: 1
+Plugins updated/added: 2
 
 # Updated plugins
 
 | Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
 |----------------|---------|
-| [Note overview](https://github.com/JackGruber/joplin-plugin-note-overview/blob/master/README.md) | 1.5.2 |
+| [Hotfolder](https://github.com/JackGruber/joplin-plugin-hotfolder/blob/master/README.md) | 1.0.1 |
+| [Favorites](https://github.com/benji300/joplin-favorites) | 1.3.0 |
 
