@@ -1,12 +1,5 @@
 # Plugin Repository Status
 
-Last run: 2021-11-17 07:34:16 +0000
+Last run: 2021-11-17 08:04:14 +0000
 
-Plugins updated/added: 1
-
-# Updated plugins
-
-| Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
-|----------------|---------|
-| [Note Link System](https://github.com/ylc395/joplin-plugin-note-link-system) | 0.0.3 |
-
+Plugins updated/added: 0
