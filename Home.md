@@ -1,12 +1,12 @@
 # Plugin Repository Status
 
-Last run: 2021-12-05 07:04:24 +0000
+Last run: 2021-12-05 07:34:25 +0000
 
 Plugins updated/added: 1
 
-# Updated plugins
+# New plugins
 
 | Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
 |----------------|---------|
-| [Outline](https://github.com/cqroot/joplin-outline) | 1.3.0 |
+| [Metis](https://github.com/hieuthi/joplin-plugin-metis) | 0.1.0 |
 
