@@ -1,12 +1,5 @@
 # Plugin Repository Status
 
-Last run: 2022-01-04 03:05:04 +0000
+Last run: 2022-01-04 03:34:59 +0000
 
-Plugins updated/added: 1
-
-# Updated plugins
-
-| Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
-|----------------|---------|
-| [Pages Publisher](https://github.com/ylc395/joplin-plugin-pages-publisher) | 1.6.2 |
-
+Plugins updated/added: 0
