@@ -1,6 +1,6 @@
 # Plugin Repository Status
 
-Last run: 2022-01-06 07:34:59 +0000
+Last run: 2022-01-06 08:05:01 +0000
 
 Plugins updated/added: 1
 
@@ -8,5 +8,5 @@ Plugins updated/added: 1
 
 | Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
 |----------------|---------|
-| [JSheets](https://github.com/ThibaultJanBeyer/joplin-sheets) | 1.0.0 |
+| [JSheets](https://github.com/ThibaultJanBeyer/joplin-sheets) | 1.1.3 |
 
