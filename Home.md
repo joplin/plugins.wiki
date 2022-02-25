@@ -1,6 +1,6 @@
 # Plugin Repository Status
 
-Last run: 2022-02-25 20:35:36 +0000
+Last run: 2022-02-25 21:06:59 +0000
 
 Plugins updated/added: 1
 
@@ -8,5 +8,5 @@ Plugins updated/added: 1
 
 | Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
 |----------------|---------|
-| [macOS theme](https://github.com/ajilderda/joplin-macos-native-theme) | 1.2.16 |
+| [macOS theme](https://github.com/ajilderda/joplin-macos-native-theme) | 1.2.17 |
 
