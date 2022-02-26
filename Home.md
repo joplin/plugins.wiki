@@ -1,5 +1,12 @@
 # Plugin Repository Status
 
-Last run: 2022-02-26 18:36:04 +0000
+Last run: 2022-02-26 19:06:44 +0000
 
-Plugins updated/added: 0
+Plugins updated/added: 1
+
+# New plugins
+
+| Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
+|----------------|---------|
+| [Draw.io](https://github.com/marc0l92/joplin-plugin-drawio#readme) | 0.1.0 |
+
