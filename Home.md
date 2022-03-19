@@ -1,5 +1,12 @@
 # Plugin Repository Status
 
-Last run: 2022-03-19 06:05:03 +0000
+Last run: 2022-03-19 06:35:09 +0000
 
-Plugins updated/added: 0
+Plugins updated/added: 1
+
+# Updated plugins
+
+| Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
+|----------------|---------|
+| [Repeating To-Dos](https://discourse.joplinapp.org/t/plugin-repeating-to-dos/16470) | 0.9.0 |
+
