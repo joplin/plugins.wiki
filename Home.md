@@ -1,6 +1,6 @@
 # Plugin Repository Status
 
-Last run: 2022-04-14 04:35:20 +0000
+Last run: 2022-04-14 05:05:09 +0000
 
 Plugins updated/added: 1
 
@@ -8,5 +8,5 @@ Plugins updated/added: 1
 
 | Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
 |----------------|---------|
-| [Inline TODO](https://github.com/CalebJohn/joplin-inline-todo#readme) | 1.0.2 |
+| [Inline TODO](https://github.com/CalebJohn/joplin-inline-todo#readme) | 1.0.3 |
 
