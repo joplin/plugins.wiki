@@ -1,12 +1,12 @@
 # Plugin Repository Status
 
-Last run: 2022-05-31 02:35:10 +0000
+Last run: 2022-05-31 03:05:16 +0000
 
 Plugins updated/added: 1
 
-# Updated plugins
+# New plugins
 
 | Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
 |----------------|---------|
-| [Enhancement](https://github.com/SeptemberHX/joplin-plugin-enhancement.git) | 0.7.0 |
+| [ReadCube Papers](https://github.com/SeptemberHX/joplin-plugin-readcube-papers.git) | 1.0.0 |
 
