@@ -1,5 +1,12 @@
 # Plugin Repository Status
 
-Last run: 2022-06-23 15:05:44 +0000
+Last run: 2022-06-23 15:35:10 +0000
 
-Plugins updated/added: 0
+Plugins updated/added: 1
+
+# Updated plugins
+
+| Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
+|----------------|---------|
+| [Athena](https://github.com/makaanneo/joplin-plugin-athena) | 1.9.1 |
+
