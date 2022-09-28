@@ -1,12 +1,5 @@
 # Plugin Repository Status
 
-Last run: 2022-09-28 01:37:25 +0000
+Last run: 2022-09-28 02:06:50 +0000
 
-Plugins updated/added: 1
-
-# Updated plugins
-
-| Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
-|----------------|---------|
-| [Freehand Drawing](https://github.com/personalizedrefrigerator/joplin-draw) | 1.0.21 |
-
+Plugins updated/added: 0
