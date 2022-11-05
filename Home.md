@@ -1,13 +1,5 @@
 # Plugin Repository Status
 
-Last run: 2022-11-05 23:07:22 +0000
+Last run: 2022-11-05 23:37:20 +0000
 
-Plugins updated/added: 2
-
-# New plugins
-
-| Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
-|----------------|---------|
-| [Enhanced Editing](https://github.com/yangby/joplin-plugin-enhanced-editing) | 0.1.0 |
-| [Pseudocode Support](https://github.com/yangby/joplin-plugin-pseudocode-support) | 0.1.0 |
-
+Plugins updated/added: 0
