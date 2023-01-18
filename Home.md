@@ -1,6 +1,6 @@
 # Plugin Repository Status
 
-Last run: 2023-01-18 10:08:28 +0000
+Last run: 2023-01-18 10:38:35 +0000
 
 Plugins updated/added: 1
 
@@ -8,5 +8,5 @@ Plugins updated/added: 1
 
 | Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
 |----------------|---------|
-| [Journal](https://github.com/leenzhu/joplin-plugin-journal) | 1.0.8 |
+| [Journal](https://github.com/leenzhu/joplin-plugin-journal) | 1.0.9 |
 
