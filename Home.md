@@ -1,12 +1,12 @@
 # Plugin Repository Status
 
-Last run: 2023-03-18 17:06:55 +0000
+Last run: 2023-03-18 17:36:55 +0000
 
 Plugins updated/added: 1
 
-# New plugins
+# Updated plugins
 
 | Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
 |----------------|---------|
-| [joplin-hotkey](https://github.com/artikell/joplin-hotkey) | 1.0.0 |
+| [Outline](https://github.com/cqroot/joplin-outline) | 1.5.8 |
 
