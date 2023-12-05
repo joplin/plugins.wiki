@@ -1,6 +1,6 @@
 # Plugin Repository Status
 
-Last run: 2023-12-04 23:39:36 +0000
+Last run: 2023-12-05 00:09:32 +0000
 
 Plugins updated/added: 1
 
@@ -8,5 +8,5 @@ Plugins updated/added: 1
 
 | Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
 |----------------|---------|
-| [Bible Quote](https://github.com/DanteCoder/JoplinBibleQuote#readme) | 2.1.0 |
+| [RevealJS Integration](https://github.com/personalizedrefrigerator/joplin-plugin-revealjs-slides/) | 0.5.0 |
 
