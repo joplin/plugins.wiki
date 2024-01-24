@@ -1,12 +1,5 @@
 # Plugin Repository Status
 
-Last run: 2024-01-24 02:08:25 +0000
+Last run: 2024-01-24 02:38:23 +0000
 
-Plugins updated/added: 1
-
-# Updated plugins
-
-| Plugin &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Version |
-|----------------|---------|
-| [Attaché](https://github.com/manuerwin/joplin-plugin-attache#readme) | 1.3.2 |
-
+Plugins updated/added: 0
